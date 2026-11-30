@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-29 23:59:42",
+  "atualizado_em": "2026-11-30 12:00:42",
   "vitrine_url": "https://canalessecompensa.github.io/vitrine",
   "config": {
     "titulo": "Esse Compensa!",
@@ -18,10 +18,10 @@
       "plataforma": "ml",
       "categoria": "smartphones",
       "preco_antigo": "R$ 5.799",
-      "preco_atual": "R$ 4.559",
+      "preco_atual": "R$ 4.749",
       "preco_postagem": "R$ 4.287",
-      "desconto": "-21%",
-      "desconto_pct": 21,
+      "desconto": "-18%",
+      "desconto_pct": 18,
       "cupom": "NO PIX · FRETE GRÁTIS",
       "url_afiliado": "https://meli.la/2MBZhso",
       "imagem": "img/oferta_17.png",
@@ -32,23 +32,17 @@
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 4.287",
       "publicado_em": "2026-11-22 02:34:58",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "estatisticas_preco": {
         "menor": 4098.0,
         "menor_fmt": "R$ 4.098",
-        "media": 4342.0,
-        "media_fmt": "R$ 4.342",
+        "media": 4379.0,
+        "media_fmt": "R$ 4.379",
         "maior": 5799.0,
         "maior_fmt": "R$ 5.799",
-        "total_coletas": 10
+        "total_coletas": 11
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 02:34",
-          "data_curta": "22/11 (Post)",
-          "preco": 4287.0,
-          "preco_fmt": "R$ 4.287"
-        },
         {
           "data": "2026-11-20 17:33",
           "data_curta": "20/11",
@@ -102,6 +96,12 @@
           "data_curta": "29/11",
           "preco": 4559.0,
           "preco_fmt": "R$ 4.559"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 4749.0,
+          "preco_fmt": "R$ 4.749"
         }
       ],
       "motivo_status": ""
@@ -200,15 +200,15 @@
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 8.078",
       "publicado_em": "2026-11-17 16:43:27",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "estatisticas_preco": {
         "menor": 8078.0,
         "menor_fmt": "R$ 8.078",
-        "media": 8920.8,
-        "media_fmt": "R$ 8.920,80",
+        "media": 8985.5,
+        "media_fmt": "R$ 8.985,50",
         "maior": 11499.0,
         "maior_fmt": "R$ 11.499",
-        "total_coletas": 5
+        "total_coletas": 6
       },
       "historico_pontos": [
         {
@@ -246,6 +246,12 @@
           "data_curta": "29/11",
           "preco": 9309.0,
           "preco_fmt": "R$ 9.309"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 9309.0,
+          "preco_fmt": "R$ 9.309"
         }
       ],
       "motivo_status": ""
@@ -270,7 +276,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-13 20:33:38",
       "preco_postagem": "R$ 1.049,99",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.049,99",
       "estatisticas_preco": {
@@ -280,15 +286,9 @@
         "media_fmt": "R$ 1.372,72",
         "maior": 1449.99,
         "maior_fmt": "R$ 1.449,99",
-        "total_coletas": 18
+        "total_coletas": 19
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-20 11:59",
-          "data_curta": "20/11",
-          "preco": 1449.99,
-          "preco_fmt": "R$ 1.449,99"
-        },
         {
           "data": "2026-11-21 00:01",
           "data_curta": "21/11",
@@ -342,6 +342,12 @@
           "data_curta": "29/11",
           "preco": 1449.99,
           "preco_fmt": "R$ 1.449,99"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 1449.99,
+          "preco_fmt": "R$ 1.449,99"
         }
       ],
       "motivo_status": ""
@@ -366,25 +372,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-09 11:00:51",
       "preco_postagem": "R$ 4.549",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 4.549",
       "estatisticas_preco": {
         "menor": 4299.0,
         "menor_fmt": "R$ 4.299",
-        "media": 4627.82,
-        "media_fmt": "R$ 4.627,82",
+        "media": 4647.0,
+        "media_fmt": "R$ 4.647",
         "maior": 8650.0,
         "maior_fmt": "R$ 8.650",
-        "total_coletas": 17
+        "total_coletas": 18
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 00:03",
-          "data_curta": "22/11",
-          "preco": 4538.0,
-          "preco_fmt": "R$ 4.538"
-        },
         {
           "data": "2026-11-22 12:03",
           "data_curta": "22/11",
@@ -438,6 +438,12 @@
           "data_curta": "29/11",
           "preco": 4749.0,
           "preco_fmt": "R$ 4.749"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 4749.0,
+          "preco_fmt": "R$ 4.749"
         }
       ],
       "motivo_status": ""
@@ -462,25 +468,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-07 19:24:12",
       "preco_postagem": "R$ 2.199",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 2.199",
       "estatisticas_preco": {
         "menor": 2199.0,
         "menor_fmt": "R$ 2.199",
-        "media": 3198.55,
-        "media_fmt": "R$ 3.198,55",
+        "media": 3160.45,
+        "media_fmt": "R$ 3.160,45",
         "maior": 3999.0,
         "maior_fmt": "R$ 3.999",
-        "total_coletas": 17
+        "total_coletas": 18
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-21 12:02",
-          "data_curta": "21/11",
-          "preco": 3700.0,
-          "preco_fmt": "R$ 3.700"
-        },
         {
           "data": "2026-11-22 00:03",
           "data_curta": "22/11",
@@ -534,6 +534,12 @@
           "data_curta": "29/11",
           "preco": 3281.0,
           "preco_fmt": "R$ 3.281"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 3281.0,
+          "preco_fmt": "R$ 3.281"
         }
       ],
       "motivo_status": ""
@@ -558,25 +564,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-11 22:03:09",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_caiu",
       "variacao_postagem_txt": "Caiu R$ 19,52 desde a postagem",
       "estatisticas_preco": {
         "menor": 969.48,
         "menor_fmt": "R$ 969,48",
-        "media": 1041.49,
-        "media_fmt": "R$ 1.041,49",
+        "media": 1020.62,
+        "media_fmt": "R$ 1.020,62",
         "maior": 2099.0,
         "maior_fmt": "R$ 2.099",
-        "total_coletas": 20
+        "total_coletas": 21
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 12:03",
-          "data_curta": "22/11",
-          "preco": 1199.0,
-          "preco_fmt": "R$ 1.199"
-        },
         {
           "data": "2026-11-23 00:04",
           "data_curta": "23/11",
@@ -630,6 +630,12 @@
           "data_curta": "29/11",
           "preco": 969.48,
           "preco_fmt": "R$ 969,48"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 969.48,
+          "preco_fmt": "R$ 969,48"
         }
       ],
       "motivo_status": ""
@@ -654,25 +660,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 12:47:41",
       "preco_postagem": "R$ 1.461",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.461",
       "estatisticas_preco": {
         "menor": 1461.0,
         "menor_fmt": "R$ 1.461",
-        "media": 1595.55,
-        "media_fmt": "R$ 1.595,55",
+        "media": 1572.55,
+        "media_fmt": "R$ 1.572,55",
         "maior": 2500.0,
         "maior_fmt": "R$ 2.500",
-        "total_coletas": 23
+        "total_coletas": 24
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-23 12:05",
-          "data_curta": "23/11",
-          "preco": 1794.0,
-          "preco_fmt": "R$ 1.794"
-        },
         {
           "data": "2026-11-24 00:05",
           "data_curta": "24/11",
@@ -726,6 +726,12 @@
           "data_curta": "29/11",
           "preco": 1541.0,
           "preco_fmt": "R$ 1.541"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 1541.0,
+          "preco_fmt": "R$ 1.541"
         }
       ],
       "motivo_status": ""
@@ -738,9 +744,9 @@
       "plataforma": "ml",
       "categoria": "acessorios",
       "preco_antigo": "R$ 299",
-      "preco_atual": "R$ 135,99",
-      "desconto": "-55%",
-      "desconto_pct": 55,
+      "preco_atual": "R$ 127,99",
+      "desconto": "-57%",
+      "desconto_pct": 57,
       "cupom": "",
       "url_afiliado": "https://meli.la/1YuMhkc",
       "imagem": "img/oferta_09.png",
@@ -750,25 +756,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 12:44:34",
       "preco_postagem": "R$ 133,99",
-      "verificado_em": "2026-11-29 23:59:17",
-      "status_disponibilidade": "preco_subiu",
-      "variacao_postagem_txt": "No post original: R$ 133,99",
+      "verificado_em": "2026-11-30 12:00:14",
+      "status_disponibilidade": "preco_caiu",
+      "variacao_postagem_txt": "Caiu R$ 6 desde a postagem",
       "estatisticas_preco": {
-        "menor": 126.99,
-        "menor_fmt": "R$ 126,99",
-        "media": 134.08,
-        "media_fmt": "R$ 134,08",
+        "menor": 127.99,
+        "menor_fmt": "R$ 127,99",
+        "media": 134.17,
+        "media_fmt": "R$ 134,17",
         "maior": 299.0,
         "maior_fmt": "R$ 299",
-        "total_coletas": 16
+        "total_coletas": 17
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 00:03",
-          "data_curta": "22/11",
-          "preco": 126.99,
-          "preco_fmt": "R$ 126,99"
-        },
         {
           "data": "2026-11-22 12:03",
           "data_curta": "22/11",
@@ -822,6 +822,12 @@
           "data_curta": "29/11",
           "preco": 135.99,
           "preco_fmt": "R$ 135,99"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 127.99,
+          "preco_fmt": "R$ 127,99"
         }
       ],
       "motivo_status": ""
@@ -846,7 +852,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-12 20:18:49",
       "preco_postagem": "R$ 42,98",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "disponivel",
       "variacao_postagem_txt": " Mesmo valor da postagem",
       "estatisticas_preco": {
@@ -856,15 +862,9 @@
         "media_fmt": "R$ 42,98",
         "maior": 99.95,
         "maior_fmt": "R$ 99,95",
-        "total_coletas": 14
+        "total_coletas": 15
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-19 11:58",
-          "data_curta": "19/11",
-          "preco": 42.98,
-          "preco_fmt": "R$ 42,98"
-        },
         {
           "data": "2026-11-20 11:59",
           "data_curta": "20/11",
@@ -918,6 +918,12 @@
           "data_curta": "29/11",
           "preco": 42.98,
           "preco_fmt": "R$ 42,98"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 42.98,
+          "preco_fmt": "R$ 42,98"
         }
       ],
       "motivo_status": ""
@@ -942,25 +948,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-07 23:04:28",
       "preco_postagem": "R$ 6.569",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_caiu",
       "variacao_postagem_txt": "Caiu R$ 270 desde a postagem",
       "estatisticas_preco": {
         "menor": 6299.0,
         "menor_fmt": "R$ 6.299",
-        "media": 6746.64,
-        "media_fmt": "R$ 6.746,64",
+        "media": 6641.09,
+        "media_fmt": "R$ 6.641,09",
         "maior": 11999.0,
         "maior_fmt": "R$ 11.999",
-        "total_coletas": 19
+        "total_coletas": 20
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 00:03",
-          "data_curta": "22/11",
-          "preco": 7460.0,
-          "preco_fmt": "R$ 7.460"
-        },
         {
           "data": "2026-11-22 12:03",
           "data_curta": "22/11",
@@ -1014,6 +1014,12 @@
           "data_curta": "29/11",
           "preco": 6299.0,
           "preco_fmt": "R$ 6.299"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 6299.0,
+          "preco_fmt": "R$ 6.299"
         }
       ],
       "motivo_status": ""
@@ -1038,25 +1044,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-06 20:18:52",
       "preco_postagem": "R$ 5.651",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 5.651",
       "estatisticas_preco": {
         "menor": 5273.0,
         "menor_fmt": "R$ 5.273",
-        "media": 5594.82,
-        "media_fmt": "R$ 5.594,82",
+        "media": 5617.64,
+        "media_fmt": "R$ 5.617,64",
         "maior": 7999.0,
         "maior_fmt": "R$ 7.999",
-        "total_coletas": 17
+        "total_coletas": 18
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 00:03",
-          "data_curta": "22/11",
-          "preco": 5448.0,
-          "preco_fmt": "R$ 5.448"
-        },
         {
           "data": "2026-11-22 12:03",
           "data_curta": "22/11",
@@ -1110,6 +1110,12 @@
           "data_curta": "29/11",
           "preco": 5699.0,
           "preco_fmt": "R$ 5.699"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 5699.0,
+          "preco_fmt": "R$ 5.699"
         }
       ],
       "motivo_status": ""
@@ -1134,7 +1140,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 12:45:30",
       "preco_postagem": "R$ 2.975",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 2.975",
       "estatisticas_preco": {
@@ -1144,15 +1150,9 @@
         "media_fmt": "R$ 3.404,91",
         "maior": 3500.0,
         "maior_fmt": "R$ 3.500",
-        "total_coletas": 15
+        "total_coletas": 16
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-20 11:59",
-          "data_curta": "20/11",
-          "preco": 3500.0,
-          "preco_fmt": "R$ 3.500"
-        },
         {
           "data": "2026-11-21 00:02",
           "data_curta": "21/11",
@@ -1206,6 +1206,12 @@
           "data_curta": "29/11",
           "preco": 3500.0,
           "preco_fmt": "R$ 3.500"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 3500.0,
+          "preco_fmt": "R$ 3.500"
         }
       ],
       "motivo_status": ""
@@ -1230,25 +1236,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 05:11:31",
       "preco_postagem": "R$ 1.219",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.219",
       "estatisticas_preco": {
         "menor": 1219.0,
         "menor_fmt": "R$ 1.219",
-        "media": 1332.0,
-        "media_fmt": "R$ 1.332",
+        "media": 1330.09,
+        "media_fmt": "R$ 1.330,09",
         "maior": 1599.0,
         "maior_fmt": "R$ 1.599",
-        "total_coletas": 17
+        "total_coletas": 18
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-21 12:02",
-          "data_curta": "21/11",
-          "preco": 1319.0,
-          "preco_fmt": "R$ 1.319"
-        },
         {
           "data": "2026-11-22 00:03",
           "data_curta": "22/11",
@@ -1302,6 +1302,12 @@
           "data_curta": "29/11",
           "preco": 1298.0,
           "preco_fmt": "R$ 1.298"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 1298.0,
+          "preco_fmt": "R$ 1.298"
         }
       ],
       "motivo_status": ""
@@ -1314,9 +1320,9 @@
       "plataforma": "ml",
       "categoria": "smartphones",
       "preco_antigo": "R$ 1.855",
-      "preco_atual": "R$ 1.010",
-      "desconto": "-46%",
-      "desconto_pct": 46,
+      "preco_atual": "R$ 934,15",
+      "desconto": "-50%",
+      "desconto_pct": 50,
       "cupom": "",
       "url_afiliado": "https://meli.la/2o3JQst",
       "imagem": "img/oferta_03.png",
@@ -1326,25 +1332,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-07 22:57:03",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-11-29 23:59:17",
-      "status_disponibilidade": "preco_subiu",
-      "variacao_postagem_txt": "No post original: R$ 989",
+      "verificado_em": "2026-11-30 12:00:14",
+      "status_disponibilidade": "preco_caiu",
+      "variacao_postagem_txt": "Caiu R$ 54,85 desde a postagem",
       "estatisticas_preco": {
         "menor": 892.41,
         "menor_fmt": "R$ 892,41",
-        "media": 1016.81,
-        "media_fmt": "R$ 1.016,81",
+        "media": 1003.64,
+        "media_fmt": "R$ 1.003,64",
         "maior": 1855.0,
         "maior_fmt": "R$ 1.855",
-        "total_coletas": 20
+        "total_coletas": 21
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 12:03",
-          "data_curta": "22/11",
-          "preco": 1079.0,
-          "preco_fmt": "R$ 1.079"
-        },
         {
           "data": "2026-11-23 00:04",
           "data_curta": "23/11",
@@ -1398,6 +1398,12 @@
           "data_curta": "29/11",
           "preco": 1010.0,
           "preco_fmt": "R$ 1.010"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 934.15,
+          "preco_fmt": "R$ 934,15"
         }
       ],
       "motivo_status": ""
@@ -1422,25 +1428,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 05:09:52",
       "preco_postagem": "R$ 718,20",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 718,20",
       "estatisticas_preco": {
         "menor": 718.2,
         "menor_fmt": "R$ 718,20",
-        "media": 823.81,
-        "media_fmt": "R$ 823,81",
-        "maior": 1660.0,
-        "maior_fmt": "R$ 1.660",
-        "total_coletas": 21
+        "media": 738.28,
+        "media_fmt": "R$ 738,28",
+        "maior": 1049.0,
+        "maior_fmt": "R$ 1.049",
+        "total_coletas": 22
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 12:03",
-          "data_curta": "22/11",
-          "preco": 1660.0,
-          "preco_fmt": "R$ 1.660"
-        },
         {
           "data": "2026-11-23 00:04",
           "data_curta": "23/11",
@@ -1494,6 +1494,12 @@
           "data_curta": "29/11",
           "preco": 719.1,
           "preco_fmt": "R$ 719,10"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
+          "preco": 719.1,
+          "preco_fmt": "R$ 719,10"
         }
       ],
       "motivo_status": ""
@@ -1518,25 +1524,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-06 19:33:59",
       "preco_postagem": "R$ 629",
-      "verificado_em": "2026-11-29 23:59:17",
+      "verificado_em": "2026-11-30 12:00:14",
       "status_disponibilidade": "preco_caiu",
       "variacao_postagem_txt": "Caiu R$ 30 desde a postagem",
       "estatisticas_preco": {
         "menor": 599.0,
         "menor_fmt": "R$ 599",
-        "media": 641.2,
-        "media_fmt": "R$ 641,20",
+        "media": 632.17,
+        "media_fmt": "R$ 632,17",
         "maior": 1299.0,
         "maior_fmt": "R$ 1.299",
-        "total_coletas": 17
+        "total_coletas": 18
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-21 00:02",
-          "data_curta": "21/11",
-          "preco": 698.4,
-          "preco_fmt": "R$ 698,40"
-        },
         {
           "data": "2026-11-22 00:03",
           "data_curta": "22/11",
@@ -1588,6 +1588,12 @@
         {
           "data": "2026-11-29 11:59",
           "data_curta": "29/11",
+          "preco": 599.0,
+          "preco_fmt": "R$ 599"
+        },
+        {
+          "data": "2026-11-30 12:00",
+          "data_curta": "30/11",
           "preco": 599.0,
           "preco_fmt": "R$ 599"
         }
@@ -1667,5 +1673,5 @@
       "publicado_em": "2026-11-11 18:00:00"
     }
   ],
-  "ultima_auditoria_automatica": "2026-11-29 23:59:17"
+  "ultima_auditoria_automatica": "2026-11-30 12:00:14"
 }
