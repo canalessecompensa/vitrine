@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01 00:01:17",
+  "atualizado_em": "2026-12-01 12:01:54",
   "vitrine_url": "https://canalessecompensa.github.io/vitrine",
   "config": {
     "titulo": "Esse Compensa!",
@@ -32,7 +32,7 @@
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 4.287",
       "publicado_em": "2026-11-22 02:34:58",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "estatisticas_preco": {
         "menor": 4098.0,
         "menor_fmt": "R$ 4.098",
@@ -200,7 +200,7 @@
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 8.078",
       "publicado_em": "2026-11-17 16:43:27",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "estatisticas_preco": {
         "menor": 8078.0,
         "menor_fmt": "R$ 8.078",
@@ -282,7 +282,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-13 20:33:38",
       "preco_postagem": "R$ 1.049,99",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.049,99",
       "estatisticas_preco": {
@@ -378,7 +378,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-09 11:00:51",
       "preco_postagem": "R$ 4.549",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 4.549",
       "estatisticas_preco": {
@@ -474,7 +474,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-07 19:24:12",
       "preco_postagem": "R$ 2.199",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 2.199",
       "estatisticas_preco": {
@@ -558,37 +558,31 @@
       "plataforma": "ml",
       "categoria": "smartphones",
       "preco_antigo": "R$ 2.099",
-      "preco_atual": "R$ 969,48",
-      "desconto": "-54%",
-      "desconto_pct": 54,
+      "preco_atual": "R$ 989,10",
+      "desconto": "-53%",
+      "desconto_pct": 53,
       "cupom": "",
       "url_afiliado": "https://meli.la/13q3zwi",
       "imagem": "img/oferta_11.png",
-      "menor_preco_90d": true,
+      "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
       "esgotado": false,
       "publicado_em": "2026-11-11 22:03:09",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-12-01 00:00:51",
-      "status_disponibilidade": "preco_caiu",
-      "variacao_postagem_txt": "Caiu R$ 19,52 desde a postagem",
+      "verificado_em": "2026-12-01 12:01:29",
+      "status_disponibilidade": "disponivel",
+      "variacao_postagem_txt": " Mesmo valor da postagem",
       "estatisticas_preco": {
         "menor": 969.48,
         "menor_fmt": "R$ 969,48",
-        "media": 999.76,
-        "media_fmt": "R$ 999,76",
+        "media": 983.95,
+        "media_fmt": "R$ 983,95",
         "maior": 2099.0,
         "maior_fmt": "R$ 2.099",
-        "total_coletas": 22
+        "total_coletas": 23
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-23 12:05",
-          "data_curta": "23/11",
-          "preco": 1163.0,
-          "preco_fmt": "R$ 1.163"
-        },
         {
           "data": "2026-11-24 00:05",
           "data_curta": "24/11",
@@ -642,6 +636,12 @@
           "data_curta": "01/12",
           "preco": 969.48,
           "preco_fmt": "R$ 969,48"
+        },
+        {
+          "data": "2026-12-01 12:01",
+          "data_curta": "01/12",
+          "preco": 989.1,
+          "preco_fmt": "R$ 989,10"
         }
       ],
       "motivo_status": ""
@@ -666,7 +666,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 12:47:41",
       "preco_postagem": "R$ 1.461",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.461",
       "estatisticas_preco": {
@@ -750,9 +750,9 @@
       "plataforma": "ml",
       "categoria": "acessorios",
       "preco_antigo": "R$ 299",
-      "preco_atual": "R$ 143,11",
-      "desconto": "-52%",
-      "desconto_pct": 52,
+      "preco_atual": "R$ 127,99",
+      "desconto": "-57%",
+      "desconto_pct": 57,
       "cupom": "",
       "url_afiliado": "https://meli.la/1YuMhkc",
       "imagem": "img/oferta_09.png",
@@ -762,25 +762,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 12:44:34",
       "preco_postagem": "R$ 133,99",
-      "verificado_em": "2026-12-01 00:00:51",
-      "status_disponibilidade": "preco_subiu",
-      "variacao_postagem_txt": "No post original: R$ 133,99",
+      "verificado_em": "2026-12-01 12:01:29",
+      "status_disponibilidade": "preco_caiu",
+      "variacao_postagem_txt": "Caiu R$ 6 desde a postagem",
       "estatisticas_preco": {
         "menor": 127.99,
         "menor_fmt": "R$ 127,99",
-        "media": 134.82,
-        "media_fmt": "R$ 134,82",
+        "media": 134.09,
+        "media_fmt": "R$ 134,09",
         "maior": 299.0,
         "maior_fmt": "R$ 299",
-        "total_coletas": 18
+        "total_coletas": 19
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-23 00:04",
-          "data_curta": "23/11",
-          "preco": 135.99,
-          "preco_fmt": "R$ 135,99"
-        },
         {
           "data": "2026-11-24 00:05",
           "data_curta": "24/11",
@@ -834,6 +828,12 @@
           "data_curta": "01/12",
           "preco": 143.11,
           "preco_fmt": "R$ 143,11"
+        },
+        {
+          "data": "2026-12-01 12:01",
+          "data_curta": "01/12",
+          "preco": 127.99,
+          "preco_fmt": "R$ 127,99"
         }
       ],
       "motivo_status": ""
@@ -858,7 +858,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-12 20:18:49",
       "preco_postagem": "R$ 42,98",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "disponivel",
       "variacao_postagem_txt": " Mesmo valor da postagem",
       "estatisticas_preco": {
@@ -942,37 +942,31 @@
       "plataforma": "ml",
       "categoria": "smartphones",
       "preco_antigo": "R$ 11.999",
-      "preco_atual": "R$ 6.299",
-      "desconto": "-48%",
-      "desconto_pct": 48,
+      "preco_atual": "R$ 6.987",
+      "desconto": "-42%",
+      "desconto_pct": 42,
       "cupom": "",
       "url_afiliado": "https://meli.la/2KTGb7Y",
       "imagem": "img/oferta_07.png",
-      "menor_preco_90d": true,
+      "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
       "esgotado": false,
       "publicado_em": "2026-11-07 23:04:28",
       "preco_postagem": "R$ 6.569",
-      "verificado_em": "2026-12-01 00:00:51",
-      "status_disponibilidade": "preco_caiu",
-      "variacao_postagem_txt": "Caiu R$ 270 desde a postagem",
+      "verificado_em": "2026-12-01 12:01:29",
+      "status_disponibilidade": "preco_subiu",
+      "variacao_postagem_txt": "No post original: R$ 6.569",
       "estatisticas_preco": {
         "menor": 6299.0,
         "menor_fmt": "R$ 6.299",
-        "media": 6559.27,
-        "media_fmt": "R$ 6.559,27",
+        "media": 6503.64,
+        "media_fmt": "R$ 6.503,64",
         "maior": 11999.0,
         "maior_fmt": "R$ 11.999",
-        "total_coletas": 21
+        "total_coletas": 22
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-23 00:04",
-          "data_curta": "23/11",
-          "preco": 7599.0,
-          "preco_fmt": "R$ 7.599"
-        },
         {
           "data": "2026-11-23 12:05",
           "data_curta": "23/11",
@@ -1026,6 +1020,12 @@
           "data_curta": "01/12",
           "preco": 6299.0,
           "preco_fmt": "R$ 6.299"
+        },
+        {
+          "data": "2026-12-01 12:01",
+          "data_curta": "01/12",
+          "preco": 6987.0,
+          "preco_fmt": "R$ 6.987"
         }
       ],
       "motivo_status": ""
@@ -1050,7 +1050,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-06 20:18:52",
       "preco_postagem": "R$ 5.651",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 5.651",
       "estatisticas_preco": {
@@ -1146,7 +1146,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 12:45:30",
       "preco_postagem": "R$ 2.975",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 2.975",
       "estatisticas_preco": {
@@ -1230,9 +1230,9 @@
       "plataforma": "ml",
       "categoria": "smartphones",
       "preco_antigo": "R$ 1.599",
-      "preco_atual": "R$ 1.298",
-      "desconto": "-19%",
-      "desconto_pct": 19,
+      "preco_atual": "R$ 1.310",
+      "desconto": "-18%",
+      "desconto_pct": 18,
       "cupom": "",
       "url_afiliado": "https://meli.la/2EitkFe",
       "imagem": "img/oferta_04.png",
@@ -1242,25 +1242,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 05:11:31",
       "preco_postagem": "R$ 1.219",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.219",
       "estatisticas_preco": {
         "menor": 1219.0,
         "menor_fmt": "R$ 1.219",
-        "media": 1307.36,
-        "media_fmt": "R$ 1.307,36",
+        "media": 1306.55,
+        "media_fmt": "R$ 1.306,55",
         "maior": 1599.0,
         "maior_fmt": "R$ 1.599",
-        "total_coletas": 19
+        "total_coletas": 20
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 12:03",
-          "data_curta": "22/11",
-          "preco": 1319.0,
-          "preco_fmt": "R$ 1.319"
-        },
         {
           "data": "2026-11-23 00:04",
           "data_curta": "23/11",
@@ -1314,6 +1308,12 @@
           "data_curta": "01/12",
           "preco": 1298.0,
           "preco_fmt": "R$ 1.298"
+        },
+        {
+          "data": "2026-12-01 12:01",
+          "data_curta": "01/12",
+          "preco": 1310.0,
+          "preco_fmt": "R$ 1.310"
         }
       ],
       "motivo_status": ""
@@ -1326,9 +1326,9 @@
       "plataforma": "ml",
       "categoria": "smartphones",
       "preco_antigo": "R$ 1.855",
-      "preco_atual": "R$ 1.044",
-      "desconto": "-44%",
-      "desconto_pct": 44,
+      "preco_atual": "R$ 1.011",
+      "desconto": "-45%",
+      "desconto_pct": 45,
       "cupom": "",
       "url_afiliado": "https://meli.la/2o3JQst",
       "imagem": "img/oferta_03.png",
@@ -1338,25 +1338,19 @@
       "esgotado": false,
       "publicado_em": "2026-11-07 22:57:03",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 989",
       "estatisticas_preco": {
         "menor": 892.41,
         "menor_fmt": "R$ 892,41",
-        "media": 1007.73,
-        "media_fmt": "R$ 1.007,73",
+        "media": 1017.91,
+        "media_fmt": "R$ 1.017,91",
         "maior": 1855.0,
         "maior_fmt": "R$ 1.855",
-        "total_coletas": 22
+        "total_coletas": 23
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-23 12:05",
-          "data_curta": "23/11",
-          "preco": 899.1,
-          "preco_fmt": "R$ 899,10"
-        },
         {
           "data": "2026-11-24 00:05",
           "data_curta": "24/11",
@@ -1410,6 +1404,12 @@
           "data_curta": "01/12",
           "preco": 1044.0,
           "preco_fmt": "R$ 1.044"
+        },
+        {
+          "data": "2026-12-01 12:01",
+          "data_curta": "01/12",
+          "preco": 1011.0,
+          "preco_fmt": "R$ 1.011"
         }
       ],
       "motivo_status": ""
@@ -1434,7 +1434,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-08 05:09:52",
       "preco_postagem": "R$ 718,20",
-      "verificado_em": "2026-12-01 00:00:51",
+      "verificado_em": "2026-12-01 12:01:29",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 718,20",
       "estatisticas_preco": {
@@ -1518,37 +1518,31 @@
       "plataforma": "ml",
       "categoria": "smartphones",
       "preco_antigo": "R$ 1.299",
-      "preco_atual": "R$ 665,56",
-      "desconto": "-49%",
-      "desconto_pct": 49,
+      "preco_atual": "R$ 599",
+      "desconto": "-54%",
+      "desconto_pct": 54,
       "cupom": "",
       "url_afiliado": "https://meli.la/26493KF",
       "imagem": "img/oferta_01.png",
-      "menor_preco_90d": false,
+      "menor_preco_90d": true,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
       "esgotado": false,
       "publicado_em": "2026-11-06 19:33:59",
       "preco_postagem": "R$ 629",
-      "verificado_em": "2026-12-01 00:00:51",
-      "status_disponibilidade": "preco_subiu",
-      "variacao_postagem_txt": "No post original: R$ 629",
+      "verificado_em": "2026-12-01 12:01:29",
+      "status_disponibilidade": "preco_caiu",
+      "variacao_postagem_txt": "Caiu R$ 30 desde a postagem",
       "estatisticas_preco": {
         "menor": 599.0,
         "menor_fmt": "R$ 599",
-        "media": 629.18,
-        "media_fmt": "R$ 629,18",
+        "media": 621.5,
+        "media_fmt": "R$ 621,50",
         "maior": 1299.0,
         "maior_fmt": "R$ 1.299",
-        "total_coletas": 19
+        "total_coletas": 20
       },
       "historico_pontos": [
-        {
-          "data": "2026-11-22 12:03",
-          "data_curta": "22/11",
-          "preco": 683.43,
-          "preco_fmt": "R$ 683,43"
-        },
         {
           "data": "2026-11-23 00:04",
           "data_curta": "23/11",
@@ -1602,6 +1596,12 @@
           "data_curta": "01/12",
           "preco": 665.56,
           "preco_fmt": "R$ 665,56"
+        },
+        {
+          "data": "2026-12-01 12:01",
+          "data_curta": "01/12",
+          "preco": 599.0,
+          "preco_fmt": "R$ 599"
         }
       ],
       "motivo_status": ""
@@ -1679,5 +1679,5 @@
       "publicado_em": "2026-11-11 18:00:00"
     }
   ],
-  "ultima_auditoria_automatica": "2026-12-01 00:00:51"
+  "ultima_auditoria_automatica": "2026-12-01 12:01:29"
 }
