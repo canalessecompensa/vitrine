@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02 00:02:28",
+  "atualizado_em": "2026-12-02 12:03:04",
   "vitrine_url": "https://canalessecompensa.github.io/vitrine",
   "config": {
     "titulo": "Esse Compensa!",
@@ -28,11 +28,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": true,
-      "esgotado": false,
-      "status_disponibilidade": "preco_subiu",
+      "esgotado": true,
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 4.287",
       "publicado_em": "2026-11-22 02:34:58",
-      "verificado_em": "2026-12-02 00:02:02",
+      "verificado_em": "2026-12-02 12:02:39",
       "estatisticas_preco": {
         "menor": 4287.0,
         "menor_fmt": "R$ 4.287",
@@ -104,7 +104,7 @@
           "preco_fmt": "R$ 4.749"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#16",
@@ -124,11 +124,11 @@
       "menor_preco_90d": false,
       "selo_historico": "1º registro",
       "destaque_topo": false,
-      "esgotado": false,
-      "status_disponibilidade": "preco_subiu",
+      "esgotado": true,
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 5.077",
       "publicado_em": "2026-11-18 10:43:16",
-      "verificado_em": "2026-12-02 00:02:02",
+      "verificado_em": "2026-12-02 12:02:39",
       "estatisticas_preco": {
         "menor": 5077.0,
         "menor_fmt": "R$ 5.077",
@@ -182,7 +182,7 @@
           "preco_fmt": "R$ 6.276"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#15",
@@ -202,11 +202,11 @@
       "menor_preco_90d": false,
       "selo_historico": "1º registro",
       "destaque_topo": false,
-      "esgotado": false,
-      "status_disponibilidade": "preco_subiu",
+      "esgotado": true,
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 8.078",
       "publicado_em": "2026-11-17 16:43:27",
-      "verificado_em": "2026-12-02 00:02:02",
+      "verificado_em": "2026-12-02 12:02:39",
       "estatisticas_preco": {
         "menor": 8078.0,
         "menor_fmt": "R$ 8.078",
@@ -272,7 +272,7 @@
           "preco_fmt": "R$ 9.309"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#14",
@@ -294,7 +294,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-13 20:33:38",
       "preco_postagem": "R$ 1.049,99",
-      "verificado_em": "2026-12-02 00:02:02",
+      "verificado_em": "2026-12-02 12:02:39",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.049,99",
       "estatisticas_preco": {
@@ -387,11 +387,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-09 11:00:51",
       "preco_postagem": "R$ 4.549",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 4.549",
       "estatisticas_preco": {
         "menor": 4549.0,
@@ -464,7 +464,7 @@
           "preco_fmt": "R$ 4.854"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#12",
@@ -483,11 +483,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-07 19:24:12",
       "preco_postagem": "R$ 2.199",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 2.199",
       "estatisticas_preco": {
         "menor": 2199.0,
@@ -560,7 +560,7 @@
           "preco_fmt": "R$ 3.281"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#11",
@@ -579,11 +579,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-11 22:03:09",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "disponivel",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": " Mesmo valor da postagem",
       "estatisticas_preco": {
         "menor": 969.48,
@@ -656,7 +656,7 @@
           "preco_fmt": "R$ 989,10"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#10",
@@ -675,11 +675,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço em 90 dias",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-08 12:47:41",
       "preco_postagem": "R$ 1.461",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 1.461",
       "estatisticas_preco": {
         "menor": 1461.0,
@@ -752,7 +752,7 @@
           "preco_fmt": "R$ 1.557"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#09",
@@ -771,11 +771,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-08 12:44:34",
       "preco_postagem": "R$ 133,99",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_caiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "Caiu R$ 6 desde a postagem",
       "estatisticas_preco": {
         "menor": 127.99,
@@ -848,7 +848,7 @@
           "preco_fmt": "R$ 127,99"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#08",
@@ -870,7 +870,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-12 20:18:49",
       "preco_postagem": "R$ 42,98",
-      "verificado_em": "2026-12-02 00:02:02",
+      "verificado_em": "2026-12-02 12:02:39",
       "status_disponibilidade": "disponivel",
       "variacao_postagem_txt": " Mesmo valor da postagem",
       "estatisticas_preco": {
@@ -963,11 +963,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-07 23:04:28",
       "preco_postagem": "R$ 6.569",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_caiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "Caiu R$ 170 desde a postagem",
       "estatisticas_preco": {
         "menor": 6299.0,
@@ -1040,7 +1040,7 @@
           "preco_fmt": "R$ 6.399"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#06",
@@ -1059,11 +1059,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-06 20:18:52",
       "preco_postagem": "R$ 5.651",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 5.651",
       "estatisticas_preco": {
         "menor": 5448.0,
@@ -1136,7 +1136,7 @@
           "preco_fmt": "R$ 5.909"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#05",
@@ -1155,11 +1155,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Preço verificado",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-08 12:45:30",
       "preco_postagem": "R$ 2.975",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 2.975",
       "estatisticas_preco": {
         "menor": 2975.0,
@@ -1232,7 +1232,7 @@
           "preco_fmt": "R$ 3.500"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#04",
@@ -1251,11 +1251,11 @@
       "menor_preco_90d": false,
       "selo_historico": "256 GB abaixo de R$ 1.250",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-08 05:11:31",
       "preco_postagem": "R$ 1.219",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 1.219",
       "estatisticas_preco": {
         "menor": 1219.0,
@@ -1328,7 +1328,7 @@
           "preco_fmt": "R$ 1.269"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#03",
@@ -1347,11 +1347,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-07 22:57:03",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 989",
       "estatisticas_preco": {
         "menor": 892.41,
@@ -1424,7 +1424,7 @@
           "preco_fmt": "R$ 1.010"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#02",
@@ -1443,11 +1443,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Básico confiável 128 GB",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-08 05:09:52",
       "preco_postagem": "R$ 718,20",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 718,20",
       "estatisticas_preco": {
         "menor": 718.2,
@@ -1520,7 +1520,7 @@
           "preco_fmt": "R$ 719,10"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     },
     {
       "codigo": "#01",
@@ -1539,11 +1539,11 @@
       "menor_preco_90d": false,
       "selo_historico": "Menor preço histórico",
       "destaque_topo": false,
-      "esgotado": false,
+      "esgotado": true,
       "publicado_em": "2026-11-06 19:33:59",
       "preco_postagem": "R$ 629",
-      "verificado_em": "2026-12-02 00:02:02",
-      "status_disponibilidade": "preco_subiu",
+      "verificado_em": "2026-12-02 12:02:39",
+      "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 629",
       "estatisticas_preco": {
         "menor": 599.0,
@@ -1616,7 +1616,7 @@
           "preco_fmt": "R$ 665,56"
         }
       ],
-      "motivo_status": ""
+      "motivo_status": "Lote promocional encerrado na loja"
     }
   ],
   "dicas": [
@@ -1691,5 +1691,5 @@
       "publicado_em": "2026-11-11 18:00:00"
     }
   ],
-  "ultima_auditoria_automatica": "2026-12-02 00:02:02"
+  "ultima_auditoria_automatica": "2026-12-02 12:02:39"
 }
