@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03 00:03:36",
+  "atualizado_em": "2026-12-03 12:04:12",
   "vitrine_url": "https://canalessecompensa.github.io/vitrine",
   "config": {
     "titulo": "Esse Compensa!",
@@ -32,7 +32,7 @@
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 4.287",
       "publicado_em": "2026-11-22 02:34:58",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "estatisticas_preco": {
         "menor": 4287.0,
         "menor_fmt": "R$ 4.287",
@@ -98,7 +98,7 @@
           "preco_fmt": "R$ 4.749"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 4749.0,
           "preco_fmt": "R$ 4.749"
@@ -128,7 +128,7 @@
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 5.077",
       "publicado_em": "2026-11-18 10:43:16",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "estatisticas_preco": {
         "menor": 5077.0,
         "menor_fmt": "R$ 5.077",
@@ -182,7 +182,7 @@
           "preco_fmt": "R$ 6.276"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 6276.0,
           "preco_fmt": "R$ 6.276"
@@ -212,7 +212,7 @@
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 8.078",
       "publicado_em": "2026-11-17 16:43:27",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "estatisticas_preco": {
         "menor": 8078.0,
         "menor_fmt": "R$ 8.078",
@@ -278,7 +278,7 @@
           "preco_fmt": "R$ 9.309"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 9309.0,
           "preco_fmt": "R$ 9.309"
@@ -306,7 +306,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-13 20:33:38",
       "preco_postagem": "R$ 1.049,99",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "preco_subiu",
       "variacao_postagem_txt": "No post original: R$ 1.049,99",
       "estatisticas_preco": {
@@ -402,7 +402,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-09 11:00:51",
       "preco_postagem": "R$ 4.549",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 4.549",
       "estatisticas_preco": {
@@ -470,7 +470,7 @@
           "preco_fmt": "R$ 4.854"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 4854.0,
           "preco_fmt": "R$ 4.854"
@@ -498,7 +498,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-07 19:24:12",
       "preco_postagem": "R$ 2.199",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 2.199",
       "estatisticas_preco": {
@@ -566,7 +566,7 @@
           "preco_fmt": "R$ 3.281"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 3281.0,
           "preco_fmt": "R$ 3.281"
@@ -594,7 +594,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-11 22:03:09",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": " Mesmo valor da postagem",
       "estatisticas_preco": {
@@ -662,7 +662,7 @@
           "preco_fmt": "R$ 989,10"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 989.1,
           "preco_fmt": "R$ 989,10"
@@ -690,7 +690,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-08 12:47:41",
       "preco_postagem": "R$ 1.461",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 1.461",
       "estatisticas_preco": {
@@ -758,7 +758,7 @@
           "preco_fmt": "R$ 1.557"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 1557.0,
           "preco_fmt": "R$ 1.557"
@@ -786,7 +786,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-08 12:44:34",
       "preco_postagem": "R$ 133,99",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "Caiu R$ 6 desde a postagem",
       "estatisticas_preco": {
@@ -854,7 +854,7 @@
           "preco_fmt": "R$ 127,99"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 127.99,
           "preco_fmt": "R$ 127,99"
@@ -882,7 +882,7 @@
       "esgotado": false,
       "publicado_em": "2026-11-12 20:18:49",
       "preco_postagem": "R$ 42,98",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "disponivel",
       "variacao_postagem_txt": " Mesmo valor da postagem",
       "estatisticas_preco": {
@@ -978,7 +978,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-07 23:04:28",
       "preco_postagem": "R$ 6.569",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "Caiu R$ 170 desde a postagem",
       "estatisticas_preco": {
@@ -1046,7 +1046,7 @@
           "preco_fmt": "R$ 6.399"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 6399.0,
           "preco_fmt": "R$ 6.399"
@@ -1074,7 +1074,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-06 20:18:52",
       "preco_postagem": "R$ 5.651",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 5.651",
       "estatisticas_preco": {
@@ -1142,7 +1142,7 @@
           "preco_fmt": "R$ 5.909"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 5909.0,
           "preco_fmt": "R$ 5.909"
@@ -1170,7 +1170,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-08 12:45:30",
       "preco_postagem": "R$ 2.975",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 2.975",
       "estatisticas_preco": {
@@ -1238,7 +1238,7 @@
           "preco_fmt": "R$ 3.500"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 3500.0,
           "preco_fmt": "R$ 3.500"
@@ -1266,7 +1266,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-08 05:11:31",
       "preco_postagem": "R$ 1.219",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 1.219",
       "estatisticas_preco": {
@@ -1334,7 +1334,7 @@
           "preco_fmt": "R$ 1.269"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 1269.0,
           "preco_fmt": "R$ 1.269"
@@ -1362,7 +1362,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-07 22:57:03",
       "preco_postagem": "R$ 989",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 989",
       "estatisticas_preco": {
@@ -1430,7 +1430,7 @@
           "preco_fmt": "R$ 1.010"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 1010.0,
           "preco_fmt": "R$ 1.010"
@@ -1458,7 +1458,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-08 05:09:52",
       "preco_postagem": "R$ 718,20",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 718,20",
       "estatisticas_preco": {
@@ -1526,7 +1526,7 @@
           "preco_fmt": "R$ 719,10"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 719.1,
           "preco_fmt": "R$ 719,10"
@@ -1554,7 +1554,7 @@
       "esgotado": true,
       "publicado_em": "2026-11-06 19:33:59",
       "preco_postagem": "R$ 629",
-      "verificado_em": "2026-12-03 00:03:11",
+      "verificado_em": "2026-12-03 12:03:47",
       "status_disponibilidade": "esgotado",
       "variacao_postagem_txt": "No post original: R$ 629",
       "estatisticas_preco": {
@@ -1622,7 +1622,7 @@
           "preco_fmt": "R$ 665,56"
         },
         {
-          "data": "2026-12-03 00:03",
+          "data": "2026-12-03 12:03",
           "data_curta": "03/12 (Atual)",
           "preco": 665.56,
           "preco_fmt": "R$ 665,56"
@@ -1703,5 +1703,5 @@
       "publicado_em": "2026-11-11 18:00:00"
     }
   ],
-  "ultima_auditoria_automatica": "2026-12-03 00:03:11"
+  "ultima_auditoria_automatica": "2026-12-03 12:03:47"
 }
